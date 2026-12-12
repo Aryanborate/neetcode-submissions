@@ -1,0 +1,22 @@
+class Solution {
+public:
+    bool hasDuplicate(vector<int>& nums) {
+        if (nums.empty())
+        {
+            return false;
+        }
+        int num;
+        for(int i = 0; i < nums.size() - 1; i++)
+        {
+            num = nums[i];
+            for(int j = i + 1; j < nums.size(); j++)
+            {
+                if (nums[j] == num)
+                {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+};
